@@ -1,0 +1,3 @@
+Internal staging token
+
+flag{velorynx_github_exposure}
